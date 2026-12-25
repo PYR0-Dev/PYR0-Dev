@@ -1,6 +1,6 @@
 <img align="left" src="assets/logo.png">
 
-### 👋🏻 Hi there, I'm PYR0!
+### 👋🏻 Hi, I'm PYR0!
 
 I'm a passionate **cybersecurity enthusiast** and **open-source** developer who loves coding and building projects that actually make a difference.
 
